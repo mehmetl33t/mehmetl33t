@@ -20,19 +20,6 @@
 * 💻 **Yazılım & Algoritma:** C, C++, Python ve Java ile temel programlama pratikleri ve yardımcı araçlar geliştiriyorum.
 * ⚡ **Otomasyon & Veri:** Python ile web kazıma (scraping) ve iş akışlarını kolaylaştıran scriptler yazıyorum.
 
----
-
-### 🛠️ Teknolojiler & Araçlar
-
-<div align="center">
-
-| Alan | Araçlar |
-| :--- | :--- |
-| **Diller** | `C` `C++` `Python` `Java` `SQL` |
-| **Ortam & Sistem** | `Linux` `Docker` `SQLite` `Git` |
-| **Güvenlik** | `Burp Suite` `Wireshark` `Nmap`  |
-
-</div>
 
 ---
 
