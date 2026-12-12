@@ -1,19 +1,3 @@
-<div align="center">
-
-# Selam, ben Mehmet 👋
-
-<!-- Dinamik Typing Başlık -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=Software+Development+%26+Cyber+Security;Building+Projects+%26+Security+Labs;Continuous+Learning+%26+Exploration" alt="Typing SVG" />
-</a>
-
-<p align="center">
-  Yazılım geliştirme ve siber güvenlik odaklı bir öğrenciyim. Projeler üreterek, sistemlerin işleyişini inceleyerek ve güvenlik lablarında pratik yaparak öğreniyorum.
-</p>
-
-</div>
-
----
 
 ### 🚀 Neler Yapıyorum?
 
